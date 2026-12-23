@@ -137,7 +137,7 @@
     "viz_13": {
       "type": "splunk.markdown",
       "options": {
-        "markdown": "### Speed\nThe searches look in all your indexes. To make them faster, put your index in the macro **sap_index**, for example `index=sap`.",
+        "markdown": "### Indexes\nThe searches look in these indexes. Change the macro if your data is elsewhere.\n\n**sap_index**: main, sap.",
         "fontColor": "#E6E9EE",
         "backgroundColor": "transparent",
         "fontSize": "default"
